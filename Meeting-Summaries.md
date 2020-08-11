@@ -1,4 +1,3 @@
-# Meeting Summaries
 ## Aug 4
 
 * Changes from the meeting are merged!
