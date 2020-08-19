@@ -1,3 +1,12 @@
+## Aug 18
+* Main Focus is still: [360-MVP](https://github.com/CodeForPhilly/paws-data-pipeline/projects/8)
+* Fixed and closed issue - [108](https://github.com/CodeForPhilly/paws-data-pipeline/issues/108)
+* Volgistics shifts is added in a branch. will merge once salesforce donations is added.
+    * Discussed the addition of data sources that are not part of the matching as siblings of the matching schemas based on their relation.
+* Discussed the [user_info table](https://github.com/CodeForPhilly/paws-data-pipeline/issues/86) which we will work on this week.
+    * This is key for most of the other issues left to finish 360 view
+
+
 ## Aug 11
 * Added issue 111
 * Discussed the importance of keeping the discrete data
