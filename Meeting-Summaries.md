@@ -4,7 +4,7 @@
 * Found a bug with uploading multi-sheet xls files - fixed.
     * This caused the DB to be wrong and that is also fixed.
 * user_info table is still in progress
-* We decided to remove duplicates of persons in petpoint before matching. need to create an issue for this.
+* We decided to remove duplicates of persons in petpoint before matching. [Issue](https://github.com/CodeForPhilly/paws-data-pipeline/issues/117)
 * Opened an issue to add last successful executions in the api and UI.
 
 ## Aug 18
