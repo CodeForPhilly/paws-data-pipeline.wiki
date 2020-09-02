@@ -1,3 +1,12 @@
+## Sep 1
+* Demo for new joiners
+* Added Volgistics shifts to the pipepline. showing in the UI.
+* Found a bug with uploading multi-sheet xls files - fixed.
+      * This caused the DB to be wrong and that is also fixed.
+* user_info table is still in progress
+* We decided to remove duplicates of persons in petpoint before matching. need to create an issue for this.
+* Opened an issue to add last successful executions in the api and UI.
+
 ## Aug 18
 * Main Focus is still: [360-MVP](https://github.com/CodeForPhilly/paws-data-pipeline/projects/8)
 * Fixed and closed issue - [108](https://github.com/CodeForPhilly/paws-data-pipeline/issues/108)
