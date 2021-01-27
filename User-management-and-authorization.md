@@ -4,8 +4,8 @@ Because the 360 view gives access to sensitive personal information, we need to 
 ### Roles
 There are three authorization levels/user roles:
    * User: Can use the **Common API** to view 360 data but not make any changes
-   * Editor: User, plus can use the **Editor API** to manually link existing contacts
-   * Admin: Editor, plus can use the **Admin API** to upload data and manage users
+   * Editor: User role plus can use the **Editor API** to manually link existing contacts
+   * Admin: Editor role plus can use the **Admin API** to upload data and manage users
 
 ### Login
 Upon login, the user API shall return a JSON Web [Access] Token (JWT) with a limited lifetime[1]. The JWT includes the user's role. 
