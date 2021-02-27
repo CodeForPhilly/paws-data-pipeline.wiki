@@ -17,7 +17,31 @@ The API server shall verify that user represented by the JWT is authorized to ac
 ### Implementation 
 User roles are stored in the database `pdp_user_roles` table and per-user data is stored in the `pdp_users` table.
 
-***
+### API
 
+#### No authorization required
+
+| Endpoint| Description |  
+|------------------|-----------------------------------|
+|`/api/user/test`  | Liveness test, always returns 200 |   
+|`/api/user/test_fail`  | Always fails with 401  |   
+|`/api/user/login` |  Login  |
+
+#### Valid JWT required 
+
+| Endpoint| Description |  
+|------------------|-----------------------------------|
+`/api/user/test_auth` |  Returns 200 if valid JWT presented   
+`/api/user/logout`   | Logout (optional, as client can delete JWT)   
+
+#### Admin role required
+
+| Endpoint| Description |   
+|------------------|-----------------------------------|
+`/api/admin/user/create` |  Create user   
+`/api/admin/user/get_user_count`  | Get count of all users in DB   
+`/api/admin/user/get_users` |  Get list of users with details  
+
+***
 
 [1]   *We need to decide on a lifetime that provides an appropriate balance between convenience and security. An expired Access token will require the user to login again. There is a Refresh-type token that allows automatic renewal of Access tokens without requiring the user to log in but the power of this kind of token poses additional security concerns.*
