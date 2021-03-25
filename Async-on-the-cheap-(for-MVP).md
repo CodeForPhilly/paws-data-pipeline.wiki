@@ -8,7 +8,7 @@ JS: [Using readable streams](https://developer.mozilla.org/en-US/docs/Web/API/St
 
 From the Flask side, the data it streams back would be status updates (_e.g._, every 100 rows processed) which the React client would use to update the display. When the server sends back "complete", React displays a nice completion message and the user proceeds to the 360 view. 
 #### Evaluation
-Doesn't appear to require much heavy lifting at server or client (we would need to figure out how to feed the generator on the server) but may be a bit brittle; if there's any kind of network hiccup (or user reloads the page) the stream would be broken and we wouldn't be able to tell the user anything useful.  
+Doesn't appear to require much heavy lifting at server or client (we would need to figure out how to feed the generator on the server) but may be a bit brittle; if there's any kind of network hiccup (or user reloads the page?) the stream would be broken and we wouldn't be able to tell the user anything useful.  
     
     
 ### _Client aborts Fetch, polls status API until completion_
