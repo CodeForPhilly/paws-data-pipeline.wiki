@@ -13,7 +13,9 @@ Doesn't appear to require much heavy lifting at server or client (we would need 
 ### Client aborts Fetch, polls status API until completion
 In this idea, instead of waiting for the execute() Fetch to complete, the React client uses an [AbortController](https://developer.mozilla.org/en-US/docs/Web/API/AbortController/abort) to cancel the pending Fetch. It then starts polling the API execution status endpoint, displaying updates until that endpoint reports that the operation is complete.   
 #### Evaluation   
-Using SQLAlchemy's `engine.dispose()`, I've got `/api/get_execution_status/<job_id>` working correctly. I'd probably want to have it find the lastet job instead  
+Using SQLAlchemy's `engine.dispose()`, and two uWSGI processes. I've got `/api/get_execution_status/<job_id>` working correctly. I'd probably want to have it find the latest job 
+![](https://user-images.githubusercontent.com/11001850/112061042-4ceb9580-8b34-11eb-8dc7-fb9eede44d7d.png)
+instead of having to specify it (although we could use the streaming model above to send back the job_id). We need to figure what side-effects there might be to cancelling the fetch -  
   
 
 
