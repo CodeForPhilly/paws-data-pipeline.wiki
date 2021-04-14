@@ -4,7 +4,22 @@ As of [c863c77](https://github.com/CodeForPhilly/paws-data-pipeline/commit/c863c
 * Using Postman
 
 ### Using Postman
-To use Postman, you need to :
+To use Postman:
 * Get a valid JWT, which is returned by /api/user/login   
-    * You can do this through Postman or by capturing the returned `access_token` using browser devtools
+    * You can do this through Postman or by capturing the returned `access_token`value using browser devtools
+* Tell Postman to use that value for API calls
+    * Copy the value
+    * Edit the collection (three dots when hovering to right of collection name, Edit)
+    * Choose Authorization, Type: Bearer Token 
+    * Paste value into the Token field, save
+
+Start issuing API calls
+
+### Error codes
+401 - Bad login credentials
+403 - Tried to access an Admin endpoint with user-level credentials
+422 - JWT value was corrupted/failed validation
+
+
+
 
