@@ -16,9 +16,9 @@ To use Postman:
 Start issuing API calls
 
 ### Error codes
-401 - Bad login credentials
-403 - Tried to access an Admin endpoint with user-level credentials
-422 - JWT value was corrupted/failed validation
+401 - Bad login credentials   
+403 - Tried to access an Admin endpoint with user-level credentials   
+422 - JWT value was corrupted/failed validation   
 
 
 
