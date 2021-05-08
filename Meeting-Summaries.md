@@ -59,14 +59,6 @@ Cris Simpson
 codeforphilly.org
 PAWS Data Pipeline — Projects — Code for Philly
 A Code for America Brigade
- 
-Init container running busy box waits until it sees the database answers, then it finishes
-
-Donna
-Focusing on the about page and getting it up and running and adopt the styling in the other pages
-Karla-what is the ease in which we can update it? Answer-we can easily update, but not easy for PAWs
-Uri
-Worked on what Cris described with the login
 
 
 ## Sep 1
