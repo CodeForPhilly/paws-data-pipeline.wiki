@@ -14,10 +14,10 @@ Anything that is breaking/critical we should “Rush”
     * Someone codes
     * Someone checks
     * Depends on 
-What we want to work on as a team?
-Breaking
-Nice to have vs. Critical
-360
+      *  What we want to work on as a team?
+          * Breaking
+          * Nice to have vs. Critical
+          * 360
 NI - Prioritize Data Analytics (bar charts, means, medians)
 NI - Reports
 Karla-
