@@ -41,7 +41,7 @@ Anything that is breaking/critical we should “Rush”
 * Uri
   * Worked on what Cris described with the login
 
-# Questions Cris Sent Below...
+### Questions Cris Sent Below...
 ***
 Hello, I'm here on behalf of the PAWS Data Pipeline project. We're moving toward an MVP and I've got what seems to be a minimally-viable Helm chart .  I have a few questions about deployment.
   * Feel free to send me elsewhere or to a FAQ document as appropriate!
