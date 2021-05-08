@@ -1,7 +1,7 @@
 # 5/4 Meeting:
-1. How will we get feedback from PAWS?
-1. 1. Would like to do it in a controlled and scheduled way
-Give them instructions to use it and schedule a time for feedback
+* How will we get feedback from PAWS?
+* * Would like to do it in a controlled and scheduled way
+* * * Give them instructions to use it and schedule a time for feedback
 Questions:
 When do you find it useful? When in your daily workflow are you using this?
 What are you doing that this didn’t solve?
