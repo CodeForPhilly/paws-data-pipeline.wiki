@@ -30,6 +30,12 @@ Anything that is breaking/critical we should “Rush”
     * Asked if there is a logging facility for the cluster--possibly we could put them there
     * How do we ultimately update secrets for deployment
     * Here are the questions I asked the Civic Cloud folks:
+* Stephen-fixed manual matches issue
+    * Still investigating the warnings (multiple matched groups)
+    * Working through some things through about potential issues
+    * Want these fixed before going to PAWs
+    * Looked into logging as well-bigger deal than he thought
+
 
 ***
 Hello, I'm here on behalf of the PAWS Data Pipeline project. We're moving toward an MVP and I've got what seems to be a minimally-viable Helm chart .  I have a few questions about deployment.
@@ -50,11 +56,7 @@ PAWS Data Pipeline — Projects — Code for Philly
 A Code for America Brigade
  
 Init container running busy box waits until it sees the database answers, then it finishes
-Stephen-fixed manual matches issue
-Still investigating the warnings (multiple matched groups)
-Working through some things through about potential issues
-Want these fixed before going to PAWs
-Looked into logging as well-bigger deal than he thought
+
 Donna
 Focusing on the about page and getting it up and running and adopt the styling in the other pages
 Karla-what is the ease in which we can update it? Answer-we can easily update, but not easy for PAWs
