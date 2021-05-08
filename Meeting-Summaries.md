@@ -24,10 +24,10 @@ Anything that is breaking/critical we should “Rush”
 * Cris - HELM Shark
   * Viable
   * Has all the pieces-internal bits
-Cris-sent questions to the Civic cloud group with lots of questions about the cluster
-One ongoing problems is secrets management
-Currently using bit warden
-Asked if there is a logging facility for the cluster--possibly we could put them there
+  * Cris-sent questions to the Civic cloud group with lots of questions about the cluster
+    * One ongoing problems is secrets management
+    * Currently using bit warden
+    * Asked if there is a logging facility for the cluster--possibly we could put them there
 How do we ultimately update secrets for deployment
 Here are the questions I asked the Civic Cloud folks:
 ______________________________________________________
