@@ -18,13 +18,12 @@ Anything that is breaking/critical we should “Rush”
           * Breaking
           * Nice to have vs. Critical
           * 360
-NI - Prioritize Data Analytics (bar charts, means, medians)
-NI - Reports
-Karla-
-Once we get the list of questions from Cris, we can decide if we want to ask the folks to come to one of our weekly meetings and give us information
-Cris - HELM Shark
-Viable
-Has all the pieces-internal bits
+
+* Karla
+    * Once we get the list of questions from Cris, we can decide if we want to ask the folks to come to one of our weekly meetings and give us information
+* Cris - HELM Shark
+  * Viable
+  * Has all the pieces-internal bits
 Cris-sent questions to the Civic cloud group with lots of questions about the cluster
 One ongoing problems is secrets management
 Currently using bit warden
