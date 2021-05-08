@@ -35,6 +35,11 @@ Anything that is breaking/critical we should “Rush”
     * Working through some things through about potential issues
     * Want these fixed before going to PAWs
     * Looked into logging as well-bigger deal than he thought
+* Donna
+   * Focusing on the about page and getting it up and running and adopt the styling in the other pages
+   * Karla-what is the ease in which we can update it? Answer-we can easily update, but not easy for PAWs
+* Uri
+  * Worked on what Cris described with the login
 
 
 ***
