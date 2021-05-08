@@ -5,15 +5,15 @@
   * Questions:
     * When do you find it useful? When in your daily workflow are you using this?
     * What are you doing that this didn’t solve?
-* * Once we release, schedule something with them, to show them how to use it, prime them with some questions, and ask them to use it, and then schedule something for three weeks...and then ask them. We should monitor the database each week.
+  * Once we release, schedule something with them, to show them how to use it, prime them with some questions, and ask them to use it, and then schedule something for three weeks...and then ask them. We should monitor the database each week.
 * How will we prioritize/push updates (new version/patch)?
-* * Anything that is breaking/critical we should “Rush”
-* * Grouping items into a release schedule
-* * Hope to ensure the deployment process will be something nearly anyone can do
-* * Release process:
-* * * Someone codes
-* * * Someone checks
-* * * Depends on 
+Anything that is breaking/critical we should “Rush”
+  * Grouping items into a release schedule
+  * Hope to ensure the deployment process will be something nearly anyone can do
+  * Release process:
+    * Someone codes
+    * Someone checks
+    * Depends on 
 What we want to work on as a team?
 Breaking
 Nice to have vs. Critical
