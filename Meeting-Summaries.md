@@ -28,10 +28,10 @@ Anything that is breaking/critical we should “Rush”
     * One ongoing problems is secrets management
     * Currently using bit warden
     * Asked if there is a logging facility for the cluster--possibly we could put them there
-How do we ultimately update secrets for deployment
-Here are the questions I asked the Civic Cloud folks:
-______________________________________________________
-Hello, I'm here on behalf of the PAWS Data Pipeline project. We're moving toward an MVP and I've got what seems to be a minimally-viable Helm chart .  I have a few questions about deployment.
+    * How do we ultimately update secrets for deployment
+    * Here are the questions I asked the Civic Cloud folks:
+********************
+****Hello, I'm here on behalf of the PAWS Data Pipeline project. We're moving toward an MVP and I've got what seems to be a minimally-viable Helm chart .  I have a few questions about deployment.
  Feel free to send me elsewhere or to a FAQ document as appropriate!
 Secrets - Chris mentioned that for now, secrets are kept in BitWarden.  How do we get our secrets file into BW and how do we update as needed?
 Clusters - Can we run production and dev instances? How do we differentiate and access?
