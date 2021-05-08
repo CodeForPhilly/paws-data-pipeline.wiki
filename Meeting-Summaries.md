@@ -30,13 +30,14 @@ Anything that is breaking/critical we should “Rush”
     * Asked if there is a logging facility for the cluster--possibly we could put them there
     * How do we ultimately update secrets for deployment
     * Here are the questions I asked the Civic Cloud folks:
-********************
-****Hello, I'm here on behalf of the PAWS Data Pipeline project. We're moving toward an MVP and I've got what seems to be a minimally-viable Helm chart .  I have a few questions about deployment.
- Feel free to send me elsewhere or to a FAQ document as appropriate!
-Secrets - Chris mentioned that for now, secrets are kept in BitWarden.  How do we get our secrets file into BW and how do we update as needed?
+
+***
+Hello, I'm here on behalf of the PAWS Data Pipeline project. We're moving toward an MVP and I've got what seems to be a minimally-viable Helm chart .  I have a few questions about deployment.
+  * Feel free to send me elsewhere or to a FAQ document as appropriate!
+  * Secrets - Chris mentioned that for now, secrets are kept in BitWarden.  How do we get our secrets file into BW and how do we update as needed?
 Clusters - Can we run production and dev instances? How do we differentiate and access?
-Charts - Do we have access to run install/upgrade a chart or do we need to request this to be done?   How do we do either?
-DNS - At some point the project will live as a subdomain of  the main PAWS site but for now we want it  at pawsdp.org.
+  * Charts - Do we have access to run install/upgrade a chart or do we need to request this to be done?   How do we do either?
+  * DNS - At some point the project will live as a subdomain of  the main PAWS site but for now we want it  at pawsdp.org.
 Can we do www and dev? I assume we'll need CNAME records - to where should they point?
 SSL certs- Do we need to manage certs ourselves or would we be added as SANs to a cert for the cluster?
 Service Type - I assume there's a load balancer somewhere upstream. What Service type should our front end expose?
