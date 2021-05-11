@@ -21,7 +21,7 @@ Anything that is breaking/critical we should “Rush”
 
 * Karla
     * Once we get the list of questions from Cris, we can decide if we want to ask the folks to come to one of our weekly meetings and give us information
-* Cris - HELM Shark
+* Cris - HELM chart
   * Viable
   * Has all the pieces-internal bits
   * Cris-sent questions to the Civic cloud group with lots of questions about the cluster
