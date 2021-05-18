@@ -17,12 +17,12 @@
   * Several of the tasks assigned to Dan (root; .ignore) waiting on the answers from Code 4 Philly Ops
 
 * Cris
- * Potentially use Namespaces to keep permissions separate
- * HELM is pretty slick and creates installable bundles, starts the pod and “delete” command simply shuts stuff down.
- * Issues with deploying to Postgress 13?
- * Cris will run tests on it and look to see if there are any changes
- * Look into putting the tests into the deployment process
- * Address the group on some information on how pytests work and how to begin writing the tests as we add more functions, etc.
+  * Potentially use Namespaces to keep permissions separate
+  * HELM is pretty slick and creates installable bundles, starts the pod and “delete” command simply shuts stuff down.
+  * Issues with deploying to Postgress 13?
+  * Cris will run tests on it and look to see if there are any changes
+  * Look into putting the tests into the deployment process
+  * Address the group on some information on how pytests work and how to begin writing the tests as we add more functions, etc.
 
 * Open Items from 5/4:
   * Stephen-fixed manual matches issue
