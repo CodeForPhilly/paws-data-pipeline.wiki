@@ -1,3 +1,41 @@
+## 5/18 Notes:
+
+* Cris
+  * There is a new link
+  * DNS is working
+  * This is running at Linode
+  * 10/20 per month server
+  * http://www.pawsdp.org:32322
+  * Very slick
+  * Running Linode Kubernetes engine
+  * SSL isn’t working yet
+  * Certificates will probably want to be in the Kubernetes store
+  * HELM stuff is really easy once set up
+  * Question on how we will segregate multiple products
+  * Currently using a level 1 node
+
+* Karla
+  * Did not hear back from Cris Stefano
+  * Chime went through Code 4 Philly and hosted in the same way
+  * We are the first group that requires updates and ongoing developments
+  * Will ask Lauren about there
+  * Probably should put efforts into adding this into the actual code base
+
+* Stephen
+  * Warnings that were coming up from the matches
+  * Multiple versions of names don’t match easily
+  * Going to go through those and add to manual matches .csv
+  * For MVP it is in good shape
+
+* Uri
+  * Looking at the APIs
+  * Scheduling
+  * File Uploads
+
+* Donna
+  * Add consistent styling to the issues
+
+
 ## 5/11 Meeting:
 
 * Karla
