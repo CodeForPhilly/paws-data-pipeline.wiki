@@ -1,12 +1,12 @@
 ## 5/11 Meeting:
 
 * Karla
-* * Close to deployment
-* * Talked to Chris Alfono briefly
-* * * Team over at Code for Philly is meeting today to talk about how this deployment will work and will 
-* * * If they don’t come back tonight, Karla will reach out tomorrow, Karla gave Lauren a heads up
-* * * Will talk with them about timeframe and a backup plan
-* * Will continue to join the Code 4 Philly Open Houses to see who also might like to join the team
+  * Close to deployment
+  * Talked to Chris Alfono briefly
+    * Team over at Code for Philly is meeting today to talk about how this deployment will work and will 
+    * If they don’t come back tonight, Karla will reach out tomorrow, Karla gave Lauren a heads up
+    * Will talk with them about timeframe and a backup plan
+    * Will continue to join the Code 4 Philly Open Houses to see who also might like to join the team
 * * Folks that might want to work with data and how to provide more value from the data
 * * See if there are any test engineers who are interested in joining us
 * * Chris Alfono liked the idea of the OPs team to join our meeting
