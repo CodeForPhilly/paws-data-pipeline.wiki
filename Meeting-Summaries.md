@@ -1,3 +1,37 @@
+## 5/11 Meeting:
+
+Karla
+Close to deployment
+Talked to Chris Alfono briefly
+Team over at Code for Philly is meeting today to talk about how this deployment will work and will 
+If they don’t come back tonight, Karla will reach out tomorrow, Karla gave Lauren a heads up
+Will talk with them about timeframe and a backup plan
+Will continue to join the Code 4 Philly Open Houses to see who also might like to join the team
+Folks that might want to work with data and how to provide more value from the data
+See if there are any test engineers who are interested in joining us
+Chris Alfono liked the idea of the OPs team to join our meeting
+If there isn’t anything else pressing, we should have unit tests.
+Dan 
+We could probably sign up for something at LINODE or AWS and for the testing we repoint DNS
+Several of the tasks assigned to Dan (root; .ignore) waiting on the answers from Code 4 Philly Ops
+Cris
+Potentially use Namespaces to keep permissions separate
+HELM is pretty slick and creates installable bundles, starts the pod and “delete” command simply shuts stuff down.
+Issues with deploying to Postgress 13?
+Cris will run tests on it and look to see if there are any changes
+Look into putting the tests into the deployment process
+Address the group on some information on how pytests work and how to begin writing the tests as we add more functions, etc.
+
+Open Items from 5/4:
+Stephen-fixed manual matches issue
+Still investigating the warnings (multiple matched groups)
+Working through some things through about potential issues
+Want these fixed before going to PAWs
+Looked into logging as well-bigger deal than he thought
+Donna
+Going to add Karla’s text up and running and will then add the styling
+
+
 ## 5/4 Meeting:
 * How will we get feedback from PAWS?
   * Would like to do it in a controlled and scheduled way
