@@ -7,10 +7,11 @@
     * If they don’t come back tonight, Karla will reach out tomorrow, Karla gave Lauren a heads up
     * Will talk with them about timeframe and a backup plan
     * Will continue to join the Code 4 Philly Open Houses to see who also might like to join the team
-* * Folks that might want to work with data and how to provide more value from the data
-* * See if there are any test engineers who are interested in joining us
-* * Chris Alfono liked the idea of the OPs team to join our meeting
-* * If there isn’t anything else pressing, we should have unit tests.
+* * * Folks that might want to work with data and how to provide more value from the data
+* * * See if there are any test engineers who are interested in joining us
+* * * Chris Alfono liked the idea of the OPs team to join our meeting
+* * * If there isn’t anything else pressing, we should have unit tests.
+
 Dan 
 We could probably sign up for something at LINODE or AWS and for the testing we repoint DNS
 Several of the tasks assigned to Dan (root; .ignore) waiting on the answers from Code 4 Philly Ops
