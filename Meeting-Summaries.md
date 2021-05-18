@@ -5,7 +5,6 @@
   * DNS is working
   * This is running at Linode
   * 10/20 per month server
-  * http://www.pawsdp.org:32322
   * Very slick
   * Running Linode Kubernetes engine
   * SSL isn’t working yet
