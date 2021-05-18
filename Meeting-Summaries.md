@@ -3,8 +3,8 @@
 * Cris
   * There is a new link
   * DNS is working
-  * This is running at Linode
-  * 10/20 per month server
+  * This is running at Linode, 
+  * $10/20 per month server
   * Very slick
   * Running Linode Kubernetes engine
   * SSL isn’t working yet
@@ -14,11 +14,11 @@
   * Currently using a level 1 node
 
 * Karla
-  * Did not hear back from Cris Stefano
-  * Chime went through Code 4 Philly and hosted in the same way
+  * Did not hear back from Chris Alfano
+  * CHIME went through Code 4 Philly and hosted in the same way
   * We are the first group that requires updates and ongoing developments
-  * Will ask Lauren about there
-  * Probably should put efforts into adding this into the actual code base
+  * Will ask Lauren about their monitor resolution
+  * Probably should put efforts into adding Steve's matching rules for imperfect matching into the actual code base
 
 * Stephen
   * Warnings that were coming up from the matches
@@ -39,14 +39,14 @@
 
 * Karla
   * Close to deployment
-  * Talked to Chris Alfono briefly
+  * Talked to Chris Alfano briefly
     * Team over at Code for Philly is meeting today to talk about how this deployment will work and will 
     * If they don’t come back tonight, Karla will reach out tomorrow, Karla gave Lauren a heads up
     * Will talk with them about timeframe and a backup plan
   * Will continue to join the Code 4 Philly Open Houses to see who also might like to join the team
     * Folks that might want to work with data and how to provide more value from the data
     * See if there are any test engineers who are interested in joining us
-  * Chris Alfono liked the idea of the OPs team to join our meeting
+  * Chris Alfano liked the idea of the OPs team to join our meeting
   * If there isn’t anything else pressing, we should have unit tests.
 
 * Dan 
