@@ -1,6 +1,17 @@
+#How to Login to PAWS Data Pipeline
+* Open the secrets.py file: https://www.dropbox.com/home/PAWS%20PDP/secrets 
+* Select your login type (use this lowercase as the actual login id text). DO NOT use the uppercase version as listed in the secrets.py file.
+  * base_user
+  * base_editor
+  * base_admin
+* Match your login id type with the PW listed in quotes in the secrets.py file (do not include the quotation marks as the password)
+* Login at this URL: http://www.pawsdp.org:32322/  
+* Combine the user lowercase user ID with the PW from the secrets file
+* For security, the system will log out you out automatically after ~30 minutes
+
+
 ## 5/25 Notes:
-### headline 3
-# headline 1
+
 
 ## 5/18 Notes:
 
