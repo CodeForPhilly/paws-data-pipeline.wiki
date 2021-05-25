@@ -1,4 +1,4 @@
-#How to Login to PAWS Data Pipeline
+# How to Login to PAWS Data Pipeline
 * Open the secrets.py file: https://www.dropbox.com/home/PAWS%20PDP/secrets 
 * Select your login type (use this lowercase as the actual login id text). DO NOT use the uppercase version as listed in the secrets.py file.
   * base_user
