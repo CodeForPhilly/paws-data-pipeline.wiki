@@ -5,7 +5,7 @@
   * base_editor
   * base_admin
 * Match your login id type with the PW listed in quotes in the secrets.py file (do not include the quotation marks as the password)
-* Login at this URL: http://www.pawsdp.org:32322/  
+* Login at this URL: http://www.pawsdp.org:32322/  (the port may change by build--contact team to confirm)
 * Combine the user lowercase user ID with the PW from the secrets file
 * For security, the system will log out you out automatically after ~30 minutes
 
