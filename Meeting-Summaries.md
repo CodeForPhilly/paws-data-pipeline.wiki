@@ -9,6 +9,8 @@
 * Combine the user lowercase user ID with the PW from the secrets file
 * For security, the system will log out you out automatically after ~30 minutes
 
+
+
 ## 5/25 Notes:
 * Added information to Meeting Summaries for How To Login
 * Pilot open meeting scheduled with Lauren for 6/1 7-8pm
