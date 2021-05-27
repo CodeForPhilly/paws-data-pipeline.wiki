@@ -14,7 +14,7 @@ RBAC roles and rights are defined at [admins](https://github.com/CodeForPhilly/c
 
 ### Images
   
-Images are specified within the Helm chart in the PDP repo. 
+Images are specified in `values.yaml` within the Helm chart in the PDP repo. To deploy new code, update ??? and create a pull request. 
 
 
 ### Ingress controller
