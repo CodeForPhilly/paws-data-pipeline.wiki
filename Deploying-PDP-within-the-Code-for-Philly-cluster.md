@@ -12,9 +12,14 @@ RBAC roles and rights are defined at [admins](https://github.com/CodeForPhilly/c
 
    
 
-### Images
+### Updating deployed code 
   
-Images are specified in `values.yaml` within the Helm chart in the PDP repo. To deploy new code, update ??? and create a pull request. 
+To deploy new code,
+
+* Bump image tag versions in paws-data-pipeline/src/helm-chart/values.yaml
+* Create a release tag on the paws-data-pipeline repo like v1.2.3, such that the content under that tag includes a values.yaml with the right image versions for v1.2.3
+* Open a PR against cfp-sandbox-cluster/.holo/sources/paws-data-pipeline.toml setting ref = "refs/tags/v1.2.3"
+
 
 
 ### Ingress controller
