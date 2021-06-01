@@ -11,7 +11,17 @@
 - Go to the pipeline website, log in as admin, go to "Admin" tab, select the volgistics file from your Downloads, and click Upload
 - Upload can take a few minutes; when the upload is done, there is no immediate feedback; navigate to a different tab and then back to the Admin tab to see if the "Last Updated" date was refreshed
 
-## Salesforce: 
+## Salesforce:
+
+### Contacts 
+
+- Log into Salesforce, and go to Reports; select "Datalake Contacts & Accounts Report" from Public Reports
+- Click on the filter icon, and select "Last Modified Date" and specify the time interval since the last report 
+- Select "Export" and "Details Only", and xlsx format
+
+### Donations
+
+- Same as above but use "Datalake Donation Report"
 
 ## Shelterluv:
 
