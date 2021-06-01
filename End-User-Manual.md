@@ -15,13 +15,14 @@
 
 ### Contacts 
 
+- Go to [report in salesforce](https://phillypaws.lightning.force.com/lightning/r/Report/00O3p0000061LOEEA2/view?queryScope=userFolders)
 - Log into Salesforce, and go to Reports; select "Datalake Contacts & Accounts Report" from Public Reports
 - Click on the filter icon, and select "Last Modified Date" and specify the time interval since the last report 
 - Select "Export" and "Details Only", and xlsx format
 
 ### Donations
 
-- Same as above but use "Datalake Donation Report"
+- Same as above but use [this report](https://phillypaws.lightning.force.com/lightning/r/Report/00O3p0000061GJnEAM/view?queryScope=userFolders)
 
 ## Shelterluv:
 
