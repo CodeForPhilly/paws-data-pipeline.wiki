@@ -4,8 +4,8 @@ Welcome to the paws-data-pipeline wiki!
 |-- | --|
 Overview | 
 For users | [End user manual](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/End-User-Manual)
-Architecture | [Async on the cheap](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Async-on-the-cheap-(for-MVP)) <br> [Execution status stages](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Execution-status-stages)
+Architecture | [Async on the cheap](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Async-on-the-cheap-(for-MVP)) <br> [Execution status stages](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Execution-status-stages) <br> [User management and authorization](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/User-management-and-authorization)
 RFM | [RFM data flows](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/RFM-data-flows) <br>  [RFM db tables](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/RFM-database-tables)
-For developers | [Accessing APIs without React](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Accessing-APIs-without-React) <br> [Kubernetes setup](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Kubernetes-Setup)
-Deployment | [Deploying PDP within the Code for Philly cluster](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Deploying-PDP-within-the-Code-for-Philly-cluster)
+For developers | [Troubleshooting](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Troubleshooting) <br>[Accessing APIs without React](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Accessing-APIs-without-React) <br> [Kubernetes setup](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Kubernetes-Setup)
+Deployment |[GitHub actions](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Using-GitHub-actions) <br> [Deploying PDP within the Code for Philly cluster](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Deploying-PDP-within-the-Code-for-Philly-cluster)
 Meeting notes | [Meeting summaries](https://github.com/CodeForPhilly/paws-data-pipeline/wiki/Meeting-Summaries)
