@@ -14,3 +14,8 @@ See [Disable Hyper-V](https://docs.microsoft.com/en-us/troubleshoot/windows-clie
 See this [Docker issue](https://github.com/docker/for-win/issues/3171#issuecomment-459205576)
 * Expose the client on a non-reserved port  
 Edit the client section of `docker-compose.yml` and change 3000:3000 to 8000:3000 (or other available port) 
+
+## The RPC server is not available
+When trying to start, newer versions of Docker may give an error message that says, "The RPC server is not available."
+
+Open Docker, go to Settings (the gear button at the top), General, and make sure the checkbox next to "Use the WSL 2 based engine" is unchecked. Apply and restart.
