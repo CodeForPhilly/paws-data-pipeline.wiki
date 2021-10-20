@@ -22,13 +22,7 @@
 ### Donations
 
 - Same as above but use [this report](https://phillypaws.lightning.force.com/lightning/r/Report/00O3p0000061GJnEAM/view?queryScope=userFolders)
-- Rename the following columns: 
-
-New file -> Old file
-Recurring donor - A -> Recurring donor
-Account ID 18 -> Account ID (18 digit)
-Contact ID 18 -> Contact ID (18 Digit)
-Opportunity ID 18 -> Opportunity ID (18 Digit)
+- Click on the filter icon, and select "Close Date" and specify the time interval since the last report 
 
 ## Shelterluv:
 
