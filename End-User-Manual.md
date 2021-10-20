@@ -21,8 +21,9 @@
 
 ### Donations
 
-- Same as above but use [this report](https://phillypaws.lightning.force.com/lightning/r/Report/00O3p0000061GJnEAM/view?queryScope=userFolders)
+- Go to [this report](https://phillypaws.lightning.force.com/lightning/r/Report/00O3p0000061GJnEAM/view?queryScope=userFolders)
 - Click on the filter icon, and select "Close Date" and specify the time interval since the last report 
+- Select "Export" and "Details Only", and xlsx format
 
 ## Shelterluv:
 
