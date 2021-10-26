@@ -16,10 +16,10 @@ RBAC roles and rights are defined at [admins](https://github.com/CodeForPhilly/c
   
 To deploy new code,
 
-* Bump image tag versions in paws-data-pipeline/src/helm-chart/values.yaml
-* Commit and push to GitHub
-* Create a release tag on the paws-data-pipeline repo (e.g.) v1.2.3 (same value as above), such that the content under that tag includes the /helm-chart/values.yaml with the right image versions for v1.2.3
-* Open a PR against [cfp-sandbox-cluster/.holo/sources/paws-data-pipeline.toml](https://github.com/CodeForPhilly/cfp-sandbox-cluster/blob/main/.holo/sources/paws-data-pipeline.toml) setting ref = "refs/tags/v1.2.3"
+* Bump the image tag versions in **paws-data-pipeline/src/helm-chart/values.yaml** to the value you'll use for this deployment (e.g.
+ v.2.3.4) 
+* Commit to master, tag with the above value, push to GitHub with --follow-tags
+* Open a PR against [cfp-sandbox-cluster/.holo/sources/paws-data-pipeline.toml](https://github.com/CodeForPhilly/cfp-sandbox-cluster/blob/main/.holo/sources/paws-data-pipeline.toml) setting ref = "refs/tags/v2.3.4"
 
 
 
