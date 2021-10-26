@@ -19,7 +19,7 @@ To deploy new code,
 * Bump image tag versions in paws-data-pipeline/src/helm-chart/values.yaml
 * Commit and push to GitHub
 * Create a release tag on the paws-data-pipeline repo (e.g.) v1.2.3 (same value as above), such that the content under that tag includes the /helm-chart/values.yaml with the right image versions for v1.2.3
-* Open a PR against cfp-sandbox-cluster/.holo/sources/paws-data-pipeline.toml setting ref = "refs/tags/v1.2.3"
+* Open a PR against [cfp-sandbox-cluster/.holo/sources/paws-data-pipeline.toml](https://github.com/CodeForPhilly/cfp-sandbox-cluster/blob/main/.holo/sources/paws-data-pipeline.toml) setting ref = "refs/tags/v1.2.3"
 
 
 
