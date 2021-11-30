@@ -20,6 +20,7 @@ To deploy new code,
  v.2.3.4) 
 * Commit to master, tag with the above value, push to GitHub with --follow-tags
 * Open a PR against [cfp-sandbox-cluster/.holo/sources/paws-data-pipeline.toml](https://github.com/CodeForPhilly/cfp-sandbox-cluster/blob/main/.holo/sources/paws-data-pipeline.toml) setting ref = "refs/tags/v2.3.4"
+* The sysadmin folks hang out at https://forum.codeforphilly.org/c/project-support-center/sysadmin/20 and you can ask for help there
 
 
 
