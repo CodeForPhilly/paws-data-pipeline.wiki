@@ -28,3 +28,10 @@
 ## Shelterluv:
 
 No need to upload; system will connect to Shelterluv automatically
+
+# How to trigger matching? 
+
+Press "Run new analysis"
+
+# How to trigger new RFM scoring?
+
