@@ -19,3 +19,12 @@ Edit the client section of `docker-compose.yml` and change 3000:3000 to 8000:300
 When trying to start, newer versions of Docker may give an error message that says, "The RPC server is not available."
 
 Open Docker, go to Settings (the gear button at the top), General, and make sure the checkbox next to "Use the WSL 2 based engine" is unchecked. Apply and restart.
+
+## startServer.sh: not found
+The issue is that Git has changed your line endings from Unix-style LF to Windows-style CRLF, so your files aren't being identified.
+
+In Command Prompt, navigate to your base PAWS directory and enter the following two commands:
+
+`git config --global core.eol lf`
+
+`git config --global core.autocrlf input`
