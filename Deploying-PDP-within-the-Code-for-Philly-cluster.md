@@ -1,5 +1,5 @@
 # PDP hosting
-The PAWS Data Pipeline runs on a Kubernetes cluster donated by [Linode](www.linode.com) to the Code for Philly (CfP) project and is managed by the CfP [#civic-cloud](https://codeforphilly.slack.com/archives/CBEA7GAH0) team. 
+The PAWS Data Pipeline runs on a Kubernetes cluster donated by [Linode](www.linode.com) to the Code for Philly (CfP) project and is managed by the CfP [civic-cloud](https://forum.codeforphilly.org/c/public-development/civic-cloud/17) team. 
 
 The code and configurations for the various projects running on the cluster are managed using [hologit](https://github.com/JarvusInnovations/hologit) which  
 > _lets you declaratively define virtual sub-branches (called holobranches) within any Git branch that mix together content from their host branch, content from other repositories/branches, and executable-driven transformations._[1]
