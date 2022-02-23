@@ -28,3 +28,8 @@ In Command Prompt, navigate to your base PAWS directory and enter the following 
 `git config --global core.eol lf`
 
 `git config --global core.autocrlf input`
+
+## Docker API unavailable
+`[HPM] Error occurred while trying to proxy request /api/user/login from localhost:3000 to http://server:5000 (ENOTFOUND) (https://nodejs.org/api/errors.html#errors_common_system_errors)`
+
+- In `C:\Windows\System32\drivers\etc\hosts`, add `127.0.0.1 server`
