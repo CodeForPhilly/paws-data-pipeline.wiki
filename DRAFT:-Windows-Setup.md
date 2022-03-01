@@ -10,10 +10,10 @@ git config core.autocrlf input
 ```
 ### Download the source code
 - Navigate to local destination directory.
-- Clone the repo - `$ git clone https://github.com/CodeForPhilly/paws-data-pipeline`
+- Clone the repo - `> git clone https://github.com/CodeForPhilly/paws-data-pipeline`
 ​
 ### Confirm correct line endings
-- The above `$ git config` commands should configure git to change line endings from CRLF to LF in the `clone` process, but to avoid trouble, double check that the following files have LF line endings:
+- The above `> git config` commands should configure git to change line endings from CRLF to LF in the `clone` process, but to avoid trouble, double check that the following files have LF line endings:
 ```
 src/server/bin/startServer.sh
 src/server/bin/export_secrets.sh
@@ -23,20 +23,20 @@ See (_review 1) [here](https://github.com/carrollsa/carrollsa_public/blob/main/C
 ​
 ### Run the Docker container
 - Run the Docker Desktop client locally
-- Navigate to `.../paws-data-pipeline/src`
-- Build the container: `$ docker-compose build`
-- Run the container: `$ docker-compose up`
+- Navigate to `../paws-data-pipeline/src`
+- Build the container (do this every time you make a change to the code): `> docker-compose build`
+- Run the container: `> docker-compose up`
 
 The client should now be accessible at `http://localhost:80`.
 
-Note - Changes made to the (_review 3) [resource files?] require removing volumes and rebuilding the container:
-- `$ docker-compose down-v`
-- `$ docker-compose build`
-- `$ docker-compose up`
+Note - Changes made to the image files require removing volumes and rebuilding the container:
+- `> docker-compose down-v`
+- `> docker-compose build`
+- `> docker-compose up`
 ​
 ## Running the frontend
 ### Configure package.json
-- bash in Windows requires different syntax for setting environment variables. As a result, the `package.json` file must be changed.
+- Windows requires different syntax for setting environment variables. As a result, the `package.json` file must be changed.
 
 In `/src/client/package`, change:
 ```
@@ -56,9 +56,9 @@ to
 ```
 
 ### Run the local client
-- Navigate to `.../paws-data-pipeline/src/client`
-- Install dependencies locally - `$ npm install`
-- Run the client - `$ npm run start`
+- Navigate to `../paws-data-pipeline/src/client`
+- Install dependencies locally - `> npm install`
+- Run the client - `> npm run start`
 
 The client should now be accessible at `http://localhost:3000`.
 ​
