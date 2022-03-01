@@ -19,7 +19,7 @@ src/server/bin/startServer.sh
 src/server/bin/export_secrets.sh
 src/server/secrets_dict.py
 ```
-See (_review 1) [here](https://github.com/carrollsa/carrollsa_public/blob/main/CRLFtoLF-VSC.gif) for how to check line endings and change them, if necessary, in VSC. 
+See [this](https://github.com/carrollsa/carrollsa_public/blob/main/CRLFtoLF-VSC.md) gif for how to check line endings and change them, if necessary, in VSC. 
 ​
 ### Run the Docker container
 - Run the Docker Desktop client locally
