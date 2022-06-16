@@ -1,5 +1,5 @@
 
-Database logs are visible by attaching to paws-datapipeline-client and viewing `/var/lib/postgresql/data/log/`  
+Database logs are visible by attaching to paws-datapipeline-db and viewing `/var/lib/postgresql/data/log/`  
 
 
 Since Kubernetes performs liveness tests, there are a lot of test lines in the logs which you'll want to filter out
