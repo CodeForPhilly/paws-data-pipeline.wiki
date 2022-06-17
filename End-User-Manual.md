@@ -18,12 +18,14 @@
 - Go to [report in salesforce](https://phillypaws.lightning.force.com/lightning/r/Report/00O3p0000061LOEEA2/view?queryScope=userFolders)
 - Click on the filter icon, and select "Last Modified Date" and specify the time interval since the last report 
 - Select "Export" and "Details Only", and xlsx format
+- Rename the file 'Paws_Account_and_Contact_Data_12_01_2021_TO_06_17_2022' (replacing the dates as needed)
 
 ### Donations
 
 - Go to [this report](https://phillypaws.lightning.force.com/lightning/r/Report/00O3p0000061GJnEAM/view?queryScope=userFolders)
 - Click on the filter icon, and select "Close Date" and specify the time interval since the last report 
 - Select "Export" and "Details Only", and xlsx format
+- Rename the file 'Salesforce_PAWS_Donation_11_16_2021_TO_12_02_2021' (replacing the dates as needed)
 
 ## Shelterluv:
 
