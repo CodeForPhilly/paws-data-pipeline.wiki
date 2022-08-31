@@ -32,18 +32,15 @@ If someone's cumulative giving in the past 24 months is
 - $25 - $100 - $50: M = 1			
 - $0 - 25: M = 0
 
-- the impact labels are as follows: 
+## the impact labels are as follows: 
 
 - High impact: (F+M)/2 is between 4-5
+- Low impact: (F+M)/2 is between 1-3
 
--  Low impact: (F+M)/2 is between 1-3
-
-- the engagement labels are as follows:
+## the engagement labels are as follows:
 
 - engaged: R = 5
-
 - slipping: R is 3-4 
-
 - disengaged: R is 1-2
 
  
