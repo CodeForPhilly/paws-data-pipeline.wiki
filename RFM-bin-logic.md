@@ -43,9 +43,9 @@ If someone's cumulative giving in the past 24 months is
 - slipping: R is 3-4 
 - disengaged: R is 1-2
 
- 
 
-CAN WE INTEGRATE SCORING FOR FOSTERS/VOLUNTEERS?
+
+## CAN WE INTEGRATE SCORING FOR FOSTERS/VOLUNTEERS?
 
 "RFME" (E FOR ENGAGEMENT)
 
