@@ -49,8 +49,8 @@ If someone's cumulative giving in the past 24 months is
 
 "RFME" (E FOR ENGAGEMENT)
 
-E = 5		CURRENT
-E = 4		WITHIN THE PAST YEAR
-E = 3		WITHIN THE PAST TWO YEARS
-E = 2		EVER
-E = 0		NEVER
+- E = 5		CURRENT
+- E = 4		WITHIN THE PAST YEAR
+- E = 3		WITHIN THE PAST TWO YEARS
+- E = 2		EVER
+- E = 0		NEVER
