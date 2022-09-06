@@ -49,8 +49,11 @@ If someone's cumulative giving in the past 24 months is
 
 "RFME" (E FOR ENGAGEMENT)
 
-- E = 5		CURRENT
-- E = 4		WITHIN THE PAST YEAR
-- E = 3		WITHIN THE PAST TWO YEARS
-- E = 2		EVER
-- E = 0		NEVER
+- volunteered or fostered in the past 30 days: E = 5
+- volunteered or fostered in the past 6 months days: E = 4
+- volunteered or fostered in the past year: E = 3
+- volunteered or fostered in the past 2 years: E = 2
+- volunteered or fostered ever: E = 1
+- volunteered or fostered never: E = 0
+
+(modified from Lauren's request of: E = 5 (CURRENT), E = 4 (WITHIN THE PAST YEAR), E = 3 (WITHIN THE PAST TWO YEARS), E = 2 (EVER), E = 0 (NEVER), because "1" value was missing and needed more specific definition of "current")
