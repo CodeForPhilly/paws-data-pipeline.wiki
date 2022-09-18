@@ -2,6 +2,20 @@
 
 A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin page, and upload the most recent report of volunteer records from Volgistics. At the next regularly scheduled run time for the pipeline, the pipeline will run the matching logic and identify any new matches, automatically calling the ShelterLuv and the Salesforce APIs. After the matching is complete, the pipeline will push data to PAWS' Salesforce. Within Salesforce, the RFM logic will run and attach an updated RFM score to each constituent. 
 
+# Maintenance requirements
+
+1. The UI and app are accessible by PAWS users
+2. Only authorized users can log in
+3. PAWS can manage user access as needed (add/remove/change password)
+4. An admin user can upload a Volunteer dataset
+5. The backend successfully connects to Salesforce and ShelterLuv APIs
+6. The matching process completes successfully
+7. Data is written to PAWS' Salesforce successfully
+8. The matching process executes on a regular schedule 
+9. PAWS can modify the regular schedule
+10. PAWS can request stopping the pipeline, the matching, or the RFM calculation
+11. PAWS has a channel for communicating about pipeline issues, questions, and requests for further development
+
 # Open Questions
 
 1) We registered the [pawsdp.org](http://pawsdp.org/) domain but could we get a subdomain from PAWS ([dp.phillypaws.org](http://dp.phillypaws.org/) ?) to make renewal easier for PAWS?
