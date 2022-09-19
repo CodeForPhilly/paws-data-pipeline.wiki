@@ -19,4 +19,4 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 # Open Questions
 
 1) We registered the [pawsdp.org](http://pawsdp.org/) domain but could we get a subdomain from PAWS ([dp.phillypaws.org](http://dp.phillypaws.org/) ?) to make renewal easier for PAWS?
-
+2) How to manage access to data / confidentiality agreement? 
