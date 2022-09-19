@@ -8,6 +8,8 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 - Move CRON job to Kubernetes CRON
 - Create orientation documentation (look at other CfP projects - Chime & MatchMapper) 
 - Rotate API keys and document what to do when they time out
+- In the DB, segment data that must be kept from data that can be refreshed
+- CfP to set up an email that forwards to Slack
 
 # Maintenance requirements
 |Issue| Notes|
