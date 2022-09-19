@@ -17,6 +17,7 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 |9. PAWS can modify the regular schedule||
 |10. PAWS can request stopping the pipeline, the matching, or the RFM calculation||
 |11. PAWS has a channel for communicating about pipeline issues, questions, and requests for further development||
+|12. If there is a data breach, PAWS will be notified as asap||
 
 # Open Questions
 
