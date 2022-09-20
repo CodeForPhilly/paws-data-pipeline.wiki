@@ -16,7 +16,7 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 |--|--|
 |1. The UI and app are accessible by PAWS users||  
 |2. Only authorized users can log in| |  
-|3. PAWS can manage user access as needed (add/remove/change password)||   
+|3. PAWS can manage user access as needed (add/remove/change password)|[496](https://github.com/CodeForPhilly/paws-data-pipeline/issues/496)|   
 |4. An admin user can upload a Volunteer dataset||
 |5. The backend successfully connects to Salesforce and ShelterLuv APIs||
 |6. The matching process completes successfully||
