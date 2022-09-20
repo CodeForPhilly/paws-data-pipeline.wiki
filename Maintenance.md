@@ -4,7 +4,7 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 
 # Pre-handoff requirements
 
-- Structured, JSON-formatted logging to stdout/stderr, will be ingested by CfP Loki system.
+- Structured, JSON-formatted logging to stdout/stderr, will be ingested by CfP Loki system. ([494]|https://github.com/CodeForPhilly/paws-data-pipeline/issues/494))
 - Move cron job to Kubernetes cron ([493](https://github.com/CodeForPhilly/paws-data-pipeline/issues/493))
 - Create orientation documentation (look at other CfP projects - Chime & MatchMapper) 
 - Rotate API keys and document what to do when they time out
