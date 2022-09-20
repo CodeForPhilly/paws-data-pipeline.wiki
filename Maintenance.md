@@ -22,7 +22,7 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 |6. The matching process completes successfully||
 |7. Data is written to PAWS' Salesforce successfully||
 |8. The matching process executes on a regular schedule|| 
-|9. PAWS can modify the regular schedule||
+|9. PAWS can modify the regular schedule|Likely will need to talk to CfP about this|
 |10. PAWS can request stopping the pipeline, the matching, or the RFM calculation|[497](https://github.com/CodeForPhilly/paws-data-pipeline/issues/497)|
 |11. PAWS has a channel for communicating about pipeline issues, questions, and requests for further development||
 |12. If there is a data breach, PAWS will be notified as asap||
