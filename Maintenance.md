@@ -8,7 +8,7 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 - Move cron job to Kubernetes cron ([493](https://github.com/CodeForPhilly/paws-data-pipeline/issues/493)) 
 - Create orientation documentation (look at other CfP projects - Chime & MatchMapper) 
 - Rotate API keys and document what to do when they time out
-- In the DB, segment data that must be kept from data that can be refreshed
+- In the DB, segment data that must be kept from data that can be refreshed ([495](https://github.com/CodeForPhilly/paws-data-pipeline/issues/495))
 - CfP to set up an email that forwards to Slack
 
 # Maintenance requirements
