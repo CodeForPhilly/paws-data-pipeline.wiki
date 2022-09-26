@@ -17,15 +17,15 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 |1. The UI and app are accessible by PAWS users|[***]()|  
 |2. Only authorized users can log in|[***]()|  
 |3. PAWS can manage user access as needed (add/remove/change password)|[496](https://github.com/CodeForPhilly/paws-data-pipeline/issues/496)|   
-|4. An admin user can upload a Volunteer dataset||
-|5. The backend successfully connects to Salesforce and ShelterLuv APIs||
-|6. The matching process completes successfully||
-|7. Data is written to PAWS' Salesforce successfully||
-|8. The matching process executes on a regular schedule|| 
+|4. An admin user can upload a Volunteer dataset|[***]()|
+|5. The backend successfully connects to Salesforce and ShelterLuv APIs|[***]()|
+|6. The matching process completes successfully|[***]()|
+|7. Data is written to PAWS' Salesforce successfully|[***]()|
+|8. The matching process executes on a regular schedule|[***]()| 
 |9. PAWS can modify the regular schedule|PAWS will likely will need to talk to CfP about this ([493](https://github.com/CodeForPhilly/paws-data-pipeline/issues/493))|
 |10. PAWS can request stopping the pipeline, the matching, or the RFM calculation|[497](https://github.com/CodeForPhilly/paws-data-pipeline/issues/497)|
-|11. PAWS has a channel for communicating about pipeline issues, questions, and requests for further development||
-|12. If there is a data breach, PAWS will be notified as asap||
+|11. PAWS has a channel for communicating about pipeline issues, questions, and requests for further development|[***]()|
+|12. If there is a data breach, PAWS will be notified as asap|[***]()|
 
 # Open Questions
 
