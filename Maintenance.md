@@ -9,7 +9,7 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 - Create orientation documentation (look at other CfP projects - Chime & MatchMapper) ([498](https://github.com/CodeForPhilly/paws-data-pipeline/issues/498))
 - Rotate API keys and document what to do when they time out ([499](https://github.com/CodeForPhilly/paws-data-pipeline/issues/499))
 - In the DB, segment data that must be kept from data that can be refreshed ([495](https://github.com/CodeForPhilly/paws-data-pipeline/issues/495))
-- CfP to set up an email that forwards to Slack ([***]())
+- CfP to set up an email that forwards to Slack ([500](https://github.com/CodeForPhilly/paws-data-pipeline/issues/500))
 
 # Maintenance requirements
 |Issue| Notes|
