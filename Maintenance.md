@@ -21,11 +21,11 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 |5. The backend successfully connects to Salesforce and ShelterLuv APIs|[504](https://github.com/CodeForPhilly/paws-data-pipeline/issues/504)|
 |6. The matching process completes successfully|[505](https://github.com/CodeForPhilly/paws-data-pipeline/issues/505)|
 |7. Data is written to PAWS' Salesforce successfully|[506](https://github.com/CodeForPhilly/paws-data-pipeline/issues/506)|
-|8. The matching process executes on a regular schedule|[***]()| 
+|8. The matching process executes on a regular schedule|[507](https://github.com/CodeForPhilly/paws-data-pipeline/issues/507)| 
 |9. PAWS can modify the regular schedule|PAWS will likely will need to talk to CfP about this ([493](https://github.com/CodeForPhilly/paws-data-pipeline/issues/493))|
 |10. PAWS can request stopping the pipeline, the matching, or the RFM calculation|[497](https://github.com/CodeForPhilly/paws-data-pipeline/issues/497)|
-|11. PAWS has a channel for communicating about pipeline issues, questions, and requests for further development|[***]()|
-|12. If there is a data breach, PAWS will be notified as asap|[***]()|
+|11. PAWS has a channel for communicating about pipeline issues, questions, and requests for further development|[508](https://github.com/CodeForPhilly/paws-data-pipeline/issues/508)|
+|12. If there is a data breach, PAWS will be notified as asap|[509](https://github.com/CodeForPhilly/paws-data-pipeline/issues/509)|
 
 # Open Questions
 
