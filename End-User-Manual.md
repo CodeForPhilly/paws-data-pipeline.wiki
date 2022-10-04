@@ -1,6 +1,14 @@
+# How to use the pipeline?
+
+On a regular basis (e.g. weekly), at a cadence specified by PAWS, the data pipeline runs a refresh of all the automated data sources (ShelterLuv,  Salesforce). Every time it runs, matches will be re-assessed and foster data updated. In order to update volunteer data as well, the volunteer data needs to be manually exported from Volgistics and uploaded into the data pipeline prior to its next run. 
+
 # Where to access the pipeline? 
 
+Log in to the pipeline here: https://test.pawsdp.org/
+
 # How to log in?
+
+New users are created through a PAWS admin user (contact PAWS staff). If an existing user needs to reset their password, they can do so via the "Forgot password?" option on the login screen. 
 
 # How to update data?
 
@@ -36,4 +44,5 @@ No need to upload; system will connect to Shelterluv automatically
 Press "Run new analysis"
 
 # How to trigger new RFM scoring?
+
 
