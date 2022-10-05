@@ -8,7 +8,7 @@ Log in to the pipeline here: https://test.pawsdp.org/
 
 # How to log in?
 
-New users are created through a PAWS admin user (contact PAWS staff). If an existing user needs to reset their password, they can do so via the "Forgot password?" option on the login screen. 
+New users are created through a PAWS admin user (contact PAWS staff). Resetting passwords will also be done through a PAWS admin user, where the PAWS admin will set a new password for the user. Contact PAWS staff for assistance. 
 
 # How to update data?
 
@@ -18,6 +18,14 @@ New users are created through a PAWS admin user (contact PAWS staff). If an exis
 - When the report is done, an email will appear in the Volgistics Mailbox with the subject "All volunteer information (stock)"; clicking on this message will save the excel file to your computer
 - Go to the pipeline website, log in as admin, go to "Admin" tab, select the volgistics file from your Downloads, and click Upload
 - Upload can take a few minutes; when the upload is done, there is no immediate feedback; navigate to a different tab and then back to the Admin tab to see if the "Last Updated" date was refreshed
+
+# How to trigger new RFM scoring?
+
+RFM scoring is
+
+
+
+# Old Stuff (DO NOT USE)
 
 ## Salesforce:
 
@@ -34,15 +42,3 @@ New users are created through a PAWS admin user (contact PAWS staff). If an exis
 - Click on the filter icon, and select "Close Date" and specify the time interval since the last report 
 - Select "Export" and "Details Only", and xlsx format
 - Rename the file 'Salesforce_PAWS_Donation_11_16_2021_TO_12_02_2021' (replacing the dates as needed)
-
-## Shelterluv:
-
-No need to upload; system will connect to Shelterluv automatically
-
-# How to trigger matching? 
-
-Press "Run new analysis"
-
-# How to trigger new RFM scoring?
-
-
