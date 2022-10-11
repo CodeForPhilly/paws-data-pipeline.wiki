@@ -17,13 +17,7 @@ A PAWS user will log into the UI (https://test.pawsdp.org/) and go to the Admin 
 |1. The UI and app are accessible by PAWS users|[501](https://github.com/CodeForPhilly/paws-data-pipeline/issues/501)|  
 |2. Only authorized users can log in [502](https://github.com/CodeForPhilly/paws-data-pipeline/issues/502)| Complete - the login screen and authentication process prevents unauthorized users from accessing the data.|  
 |3. PAWS can manage user access as needed (add/remove/change password)|[496](https://github.com/CodeForPhilly/paws-data-pipeline/issues/496)|   
-|4. An admin user can upload a Volunteer dataset [503](https://github.com/CodeForPhilly/paws-data-pipeline/issues/503)|Instructions:
-
-- Log in to Volgistics, go to Print -> Table Style Reports -> Excel Spreadsheet -> "All volunteer information (stock)"
-- When the report is done, an email will appear in the Volgistics Mailbox with the subject "All volunteer information (stock)"; clicking on this message will save the excel file to your computer
-- Go to the pipeline website, log in as admin, go to "Admin" tab, select the volgistics file from your Downloads, and click Upload
-- Upload can take a few minutes; when the upload is done, there may not be immediate feedback; navigate to a different tab and then back to the Admin tab to see if the "Last Updated" date was refreshed
-- Done! The data will be used the next time the pipeline runs|
+|4. An admin user can upload a Volunteer dataset [503](https://github.com/CodeForPhilly/paws-data-pipeline/issues/503)|Instructions: 1) Log in to Volgistics, go to Print -> Table Style Reports -> Excel Spreadsheet -> "All volunteer information (stock)"; 2) When the report is done, an email will appear in the Volgistics Mailbox with the subject "All volunteer information (stock)"; clicking on this message will save the excel file to your computer 3) Go to the pipeline website, log in as admin, go to "Admin" tab, select the volgistics file from your Downloads, and click Upload; 4) Upload can take a few minutes; when the upload is done, there may not be immediate feedback; navigate to a different tab and then back to the Admin tab to see if the "Last Updated" date was refreshed; 5) Done! The data will be used the next time the pipeline runs|
 |5. The backend successfully connects to Salesforce and ShelterLuv APIs|[504](https://github.com/CodeForPhilly/paws-data-pipeline/issues/504)|
 |6. The matching process completes successfully|[505](https://github.com/CodeForPhilly/paws-data-pipeline/issues/505)|
 |7. Data is written to PAWS' Salesforce successfully|[506](https://github.com/CodeForPhilly/paws-data-pipeline/issues/506)|
