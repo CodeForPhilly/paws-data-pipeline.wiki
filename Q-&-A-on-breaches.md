@@ -12,7 +12,7 @@ Two concerns:
 
 ***
 3. What are the ways to access the system/data?_   
-_- Log into website (Password leak, brute-forcing)_   
+_- Log into website (Password leak, brute-forcing, exploit login process)_   
 _- Via CfP k8s administrative access_  
 _- Via PAWS Salesforce instance_  
 ***
