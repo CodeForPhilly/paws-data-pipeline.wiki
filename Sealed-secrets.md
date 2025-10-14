@@ -1,3 +1,7 @@
+Sealed secrets allow encrypting secrets that may be then be safely checked into git.   
+[About sealed secrets](https://github.com/bitnami-labs/sealed-secrets?tab=readme-ov-file#sealed-secrets-for-kubernetes)
+
+***
 
 Create Secret file (plaintext.json)
 
