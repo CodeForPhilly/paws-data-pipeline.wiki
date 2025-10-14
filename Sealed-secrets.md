@@ -10,7 +10,7 @@ Create Secret file (plaintext.json)
     "kind": "Secret",
     "apiVersion": "v1",
     "metadata": {
-        "name": "paws-secrets",    <-- wrapper
+        "name": "paws-secrets",    <-- wrapper name
         "creationTimestamp": null
     },
     "data": {
