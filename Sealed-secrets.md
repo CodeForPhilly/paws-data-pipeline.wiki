@@ -46,3 +46,4 @@ Seal (encrypt) the secret `kubeseal --cert server_pub.pem -f plaintext.json -w s
 
 The sealed file can now be checked into git 
 
+When using locally, note that the secret has to be addressed as `sealedsecret.bitnami.com/xxx-secret`
