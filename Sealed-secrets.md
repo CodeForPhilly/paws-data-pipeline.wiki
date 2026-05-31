@@ -38,6 +38,8 @@ Replace the key values with the base64-encoded values:
     }
 }
 ```
+When running `base64`, use the `-w 0` option so as not to get an extra \n.   
+
 
 Seal (encrypt) the secret `kubeseal --cert server_pub.pem -f plaintext.json -w sealed.json`  
 [kubeseal usage](https://github.com/bitnami-labs/sealed-secrets?tab=readme-ov-file#usage)    
